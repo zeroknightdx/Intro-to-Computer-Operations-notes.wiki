@@ -6,3 +6,4 @@
 3. Explain how the hack worked.
 * 
 4. How were investigators able to trace the chips back to the source?
+* 
