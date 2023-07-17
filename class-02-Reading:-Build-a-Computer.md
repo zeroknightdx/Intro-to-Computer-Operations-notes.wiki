@@ -3,8 +3,8 @@
  Under which circumstances is that true? 
 * 
 How many CPU cores does a computer need?
-* 
-1. What details are you looking for when finding a motherboard which fits your process⁰or?
+* should stick to around 6 cores
+1. What details are you looking for when finding a motherboard which fits your processor?
 * 
 1. What are the tradeoffs you’d evaluate while selecting a storage device?
 * 
