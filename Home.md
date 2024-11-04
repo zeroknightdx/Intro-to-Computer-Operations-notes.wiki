@@ -1,1 +1,1 @@
-Welcome to the ops_102_reading_nots wiki!
+Welcome to Intro to Computer Operationsreading nots wiki!
